@@ -1,0 +1,144 @@
+{
+  "Lead": {
+    "read": 6,
+    "edit": 6
+  },
+  "Support": {
+    "read": 6,
+    "edit": 0
+  },
+  "Observer": {
+    "read": 0,
+    "edit": 0
+  },
+  "schedule": [
+    {
+      "CronJobDetail": {
+        "Name": "Cloudnest nightly company count"
+      },
+      "State": "WAITING",
+      "NextFireTime": "2026-12-18T10:00:00.000+0000"
+    },
+    {
+      "CronJobDetail": {
+        "Name": "CN_Escalate-1"
+      },
+      "State": "WAITING",
+      "NextFireTime": "2026-12-18T11:30:00.000+0000"
+    }
+  ],
+  "jobs": [
+    {
+      "JobType": "BatchApex",
+      "Status": "Completed",
+      "NumberOfErrors": 0,
+      "JobItemsProcessed": 1
+    }
+  ],
+  "features": [
+    {
+      "Name": "Audit log downloads",
+      "Area__c": "Security",
+      "Stage__c": "Planned",
+      "Priority__c": 15,
+      "Demand__c": 3,
+      "Accounts_Reached__c": 3
+    },
+    {
+      "Name": "SAML single sign-on",
+      "Area__c": "Security",
+      "Stage__c": "Building",
+      "Priority__c": 6.67,
+      "Demand__c": 4,
+      "Accounts_Reached__c": 3
+    },
+    {
+      "Name": "Weekly team digest",
+      "Area__c": "Workspace",
+      "Stage__c": "Review",
+      "Priority__c": 3,
+      "Demand__c": 4,
+      "Accounts_Reached__c": 3
+    },
+    {
+      "Name": "Scheduled PDF exports",
+      "Area__c": "Reporting",
+      "Stage__c": "Review",
+      "Priority__c": 2.5,
+      "Demand__c": 3,
+      "Accounts_Reached__c": 3
+    },
+    {
+      "Name": "Shared workspace templates",
+      "Area__c": "Workspace",
+      "Stage__c": "New",
+      "Priority__c": 0.8,
+      "Demand__c": 2,
+      "Accounts_Reached__c": 2
+    },
+    {
+      "Name": "Slack release alerts",
+      "Area__c": "Integrations",
+      "Stage__c": "New",
+      "Priority__c": 0.75,
+      "Demand__c": 1,
+      "Accounts_Reached__c": 1
+    }
+  ],
+  "imports": [
+    {
+      "id": "750g800000YZkPNAA1",
+      "state": "JobComplete",
+      "processed": 6,
+      "failed": 0
+    },
+    {
+      "id": "750g800000YZkcHAAT",
+      "state": "JobComplete",
+      "processed": 6,
+      "failed": 0
+    }
+  ],
+  "roles": [
+    {
+      "LastName": "Lead",
+      "Profile": {
+        "Name": "Minimum Access - Salesforce"
+      },
+      "UserRole": {
+        "Name": "Cloudnest Product"
+      },
+      "IsActive": true
+    },
+    {
+      "LastName": "Support",
+      "Profile": {
+        "Name": "Cloudnest Platform"
+      },
+      "UserRole": {
+        "Name": "Cloudnest Support"
+      },
+      "IsActive": true
+    },
+    {
+      "LastName": "Observer",
+      "Profile": {
+        "Name": "Cloudnest Platform"
+      },
+      "UserRole": {
+        "Name": "Cloudnest Support"
+      },
+      "IsActive": true
+    }
+  ],
+  "storage": {
+    "Max": 5,
+    "Remaining": 5
+  },
+  "rules": [
+    {
+      "DeveloperName": "CN_Duplicate",
+      "IsActive": true
+    }
+  ]
+}

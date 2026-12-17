@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>63.0</apiVersion>
+    <interviewLabel>Cloudnest follow-up {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Cloudnest overdue review</label>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>FollowUp</name>
+        <label>Remind feature owner</label>
+        <locationX>80</locationX>
+        <locationY>100</locationY>
+        <faultConnector>
+            <targetReference>LogFault</targetReference>
+        </faultConnector>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>$Record.OwnerId</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Review overdue customer feedback</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+    </recordCreates>
+    <recordUpdates>
+        <name>LogFault</name>
+        <label>Record failure for product lead</label>
+        <locationX>100</locationX>
+        <locationY>100</locationY>
+        <inputAssignments>
+            <field>Automation_Error__c</field>
+            <value>
+                <elementReference>$Flow.FaultMessage</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>80</locationX>
+        <locationY>100</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Stage__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>New</stringValue>
+            </value>
+        </filters>
+        <object>CN_Feature__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <scheduledPaths>
+            <name>ReviewDue</name>
+            <connector>
+                <targetReference>FollowUp</targetReference>
+            </connector>
+            <label>Review due</label>
+            <offsetNumber>0</offsetNumber>
+            <offsetUnit>Days</offsetUnit>
+            <recordField>Review_By__c</recordField>
+            <timeSource>RecordField</timeSource>
+        </scheduledPaths>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

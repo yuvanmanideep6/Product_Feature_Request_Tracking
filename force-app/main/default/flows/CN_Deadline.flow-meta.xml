@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>63.0</apiVersion>
+    <assignments>
+        <name>SetDeadline</name>
+        <label>Set review deadline</label>
+        <locationX>100</locationX>
+        <locationY>200</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Review_By__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Deadline</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <formulas>
+        <name>Deadline</name>
+        <dataType>Date</dataType>
+        <expression>TODAY() + $CustomMetadata.CN_Config__mdt.Default.Review_Days__c</expression>
+    </formulas>
+    <interviewLabel>Cloudnest deadline {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Cloudnest review deadline</label>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>100</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>SetDeadline</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Review_By__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <object>CN_Feature__c</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

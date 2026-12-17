@@ -1,0 +1,7 @@
+"Name","Match_Key__c","Area__c"
+"Scheduled PDF exports","Reporting:scheduled pdf exports","Reporting"
+"SAML single sign-on","Security:saml single sign-on","Security"
+"Slack release alerts","Integrations:slack release alerts","Integrations"
+"Shared workspace templates","Workspace:shared workspace templates","Workspace"
+"Audit log downloads","Security:audit log downloads","Security"
+"Weekly team digest","Workspace:weekly team digest","Workspace"

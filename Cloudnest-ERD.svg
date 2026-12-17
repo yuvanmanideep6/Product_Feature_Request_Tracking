@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820"><rect width="1200" height="820" fill="#f2f6fa"/>
+<text x="46" y="44" font-family="Segoe UI,Arial,sans-serif" font-weight="700" fill="#007b72" font-size="16">CLOUDNEST SOFTWARE   /   A.5    DATA MODEL</text>
+<text x="46" y="93" font-family="Segoe UI,Arial,sans-serif" font-weight="700" fill="#122f49" font-size="35">Customer demand and product decisions</text>
+<rect x="45" y="163" width="290" height="148" rx="9" fill="white" stroke="#c5d6df"/><rect x="45" y="163" width="290" height="44" rx="7" fill="#153955"/>
+<text x="60" y="192" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">Account</text>
+<text x="60" y="235" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">PK   Id</text>
+<text x="60" y="263" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Name</text>
+<text x="60" y="291" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Customer company</text>
+<rect x="45" y="437" width="290" height="176" rx="9" fill="white" stroke="#c5d6df"/><rect x="45" y="437" width="290" height="44" rx="7" fill="#153955"/>
+<text x="60" y="466" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">Contact</text>
+<text x="60" y="509" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">PK   Id</text>
+<text x="60" y="537" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">FK   AccountId  (optional)</text>
+<text x="60" y="565" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Email   /   HasOptedOutOfEmail</text>
+<text x="60" y="593" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">CN_Inactive__c</text>
+<rect x="445" y="315" width="306" height="260" rx="9" fill="white" stroke="#c5d6df"/><rect x="445" y="315" width="306" height="44" rx="7" fill="#00776e"/>
+<text x="460" y="344" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">CN_Request__c</text>
+<text x="460" y="387" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">PK   Id     /     REQ-00001</text>
+<text x="460" y="415" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">FK   Requester__c  (lookup)</text>
+<text x="460" y="443" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">FK   Feature__c  (master-detail)</text>
+<text x="460" y="471" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Business_Need__c</text>
+<text x="460" y="499" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Impact__c   /   Points__c</text>
+<text x="460" y="527" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Subscribe__c</text>
+<text x="460" y="555" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Unique   Match_Key__c</text>
+<rect x="864" y="190" width="290" height="316" rx="9" fill="white" stroke="#c5d6df"/><rect x="864" y="190" width="290" height="44" rx="7" fill="#153955"/>
+<text x="879" y="219" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">CN_Feature__c</text>
+<text x="879" y="262" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">PK   Id     /     Name</text>
+<text x="879" y="290" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Area__c   /   Stage__c</text>
+<text x="879" y="318" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Review_By__c   /   Escalated__c</text>
+<text x="879" y="346" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Public_Update__c</text>
+<text x="879" y="374" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Internal_Notes__c</text>
+<text x="879" y="402" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Demand__c   /   Impact_Total__c</text>
+<text x="879" y="430" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Effort__c   /   Priority__c</text>
+<text x="879" y="458" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Accounts_Reached__c</text>
+<text x="879" y="486" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Unique   Match_Key__c</text>
+<path d="M188 311 L188 437" stroke="#008576" fill="none" stroke-width="2.5"/>
+<text x="201" y="346" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="17">0..1</text>
+<text x="201" y="421" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="17">0..*</text>
+<path d="M335 500 L445 500" stroke="#008576" fill="none" stroke-width="2.5"/>
+<text x="345" y="485" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="17">1</text>
+<text x="403" y="485" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="17">0..*</text>
+<path d="M751 420 L864 420" stroke="#008576" fill="none" stroke-width="2.5"/>
+<text x="762" y="405" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="17">0..*</text>
+<text x="840" y="405" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="17">1</text>
+<text x="45" y="681" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="#00776e" font-size="20">One contact can support many features. Each contact and feature pair can appear only once.</text>
+<text x="45" y="724" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="17">The request inherits feature access. The requester lookup excludes inactive contacts. Account reach counts distinct companies.</text>
+<text x="45" y="763" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="17">Priority = total impact / max(1, effort). Blocker = 5, productivity = 3, convenience = 1. A feature with no requests scores zero.</text>
+</svg>

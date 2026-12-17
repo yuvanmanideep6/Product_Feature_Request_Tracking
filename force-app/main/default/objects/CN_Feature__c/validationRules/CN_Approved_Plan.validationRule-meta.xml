@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CN_Approved_Plan</fullName>
+    <active>true</active>
+    <errorConditionFormula>
+AND(NOT($Permission.CN_Bypass), OR(ISNEW(), ISCHANGED(Stage__c)),
+OR(ISPICKVAL(Stage__c,&quot;Planned&quot;),
+AND(ISPICKVAL(Stage__c,&quot;Building&quot;),NOT(ISPICKVAL(PRIORVALUE(Stage__c),&quot;Planned&quot;))),
+AND(ISPICKVAL(Stage__c,&quot;Released&quot;),NOT(ISPICKVAL(PRIORVALUE(Stage__c),&quot;Building&quot;)))))
+</errorConditionFormula>
+    <errorMessage>Submit a reviewed feature for approval before building. Release only after building.</errorMessage>
+</ValidationRule>

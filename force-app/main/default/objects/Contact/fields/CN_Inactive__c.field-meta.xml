@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CN_Inactive__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Exclude former customers from new Cloudnest requests and status emails.</inlineHelpText>
+    <label>Inactive Cloudnest requester</label>
+    <type>Checkbox</type>
+</CustomField>

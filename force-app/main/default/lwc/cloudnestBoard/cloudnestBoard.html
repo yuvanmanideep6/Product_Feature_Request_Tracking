@@ -1,0 +1,23 @@
+<template>
+    <article>
+        <header><div><small>CLOUDNEST SOFTWARE</small><h1>Feature priorities</h1>
+            <p>Top 200 open features by customer impact per effort point</p></div>
+            <lightning-button label="Refresh" onclick={handleClick}></lightning-button>
+        </header>
+        <lightning-spinner if:true={busy} alternative-text="Loading"></lightning-spinner>
+        <p if:true={error} role="alert">{error}</p>
+        <p if:true={empty}>No open features. Create one in Features to start collecting requests.</p>
+        <table>
+            <thead><tr><th>Feature</th><th>Stage</th><th>Review by</th><th>Requests</th><th>Companies</th><th>Score</th><th>Action</th></tr></thead>
+            <tbody>
+                <tr for:each={rows} for:item="row" key={row.Id}>
+                    <td><a href={row.link}>{row.Name}</a><div>{row.Area__c}</div></td>
+                    <td>{row.Stage__c}</td><td>{row.Review_By__c}</td>
+                    <td>{row.Demand__c}</td><td>{row.Accounts_Reached__c}</td><td><strong>{row.Priority__c}</strong></td>
+                    <td><lightning-button if:true={row.fresh} label="Start review" data-id={row.Id}
+                        onclick={handleClick} disabled={busy}></lightning-button></td>
+                </tr>
+            </tbody>
+        </table>
+    </article>
+</template>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Requester__c</fullName>
+    <label>Requester</label>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Choose an active Cloudnest customer.</errorMessage>
+        <filterItems>
+            <field>Contact.CN_Inactive__c</field>
+            <operation>equals</operation>
+            <value>false</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Feature Requests</relationshipLabel>
+    <relationshipName>CloudnestRequests</relationshipName>
+    <required>true</required>
+    <type>Lookup</type>
+</CustomField>

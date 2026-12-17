@@ -1,0 +1,116 @@
+{
+    "mainDeployment":  "0Afg800000QWRVyCAP",
+    "mainComponents":  93,
+    "finalUpdate":  "0Afg800000QWZlFCAX",
+    "summary":  {
+                    "outcome":  "Passed",
+                    "testRunId":  "707g80000167iZr",
+                    "testsRan":  11,
+                    "passing":  11,
+                    "failing":  0,
+                    "skipped":  0,
+                    "testStartTime":  "2026-12-17T18:31:22.000Z"
+                },
+    "tests":  [
+                  {
+                      "MethodName":  "bulkUpdate",
+                      "Outcome":  "Pass",
+                      "RunTime":  4008
+                  },
+                  {
+                      "MethodName":  "decisionText",
+                      "Outcome":  "Pass",
+                      "RunTime":  12
+                  },
+                  {
+                      "MethodName":  "hierarchyAndManualSharing",
+                      "Outcome":  "Pass",
+                      "RunTime":  2515
+                  },
+                  {
+                      "MethodName":  "lifecycle",
+                      "Outcome":  "Pass",
+                      "RunTime":  1198
+                  },
+                  {
+                      "MethodName":  "pauseForImport",
+                      "Outcome":  "Pass",
+                      "RunTime":  148
+                  },
+                  {
+                      "MethodName":  "platformIntake",
+                      "Outcome":  "Pass",
+                      "RunTime":  1269
+                  },
+                  {
+                      "MethodName":  "reachAndApi",
+                      "Outcome":  "Pass",
+                      "RunTime":  608
+                  },
+                  {
+                      "MethodName":  "rejectInvalidRequests",
+                      "Outcome":  "Pass",
+                      "RunTime":  352
+                  },
+                  {
+                      "MethodName":  "rejectionReturnsToTriage",
+                      "Outcome":  "Pass",
+                      "RunTime":  681
+                  },
+                  {
+                      "MethodName":  "roadmapApproval",
+                      "Outcome":  "Pass",
+                      "RunTime":  648
+                  },
+                  {
+                      "MethodName":  "supportRestrictions",
+                      "Outcome":  "Pass",
+                      "RunTime":  752
+                  }
+              ],
+    "coverage":  [
+                     {
+                         "name":  "CNTracker",
+                         "totalLines":  29,
+                         "totalCovered":  29,
+                         "coveredPercent":  100
+                     },
+                     {
+                         "name":  "CNBoard",
+                         "totalLines":  12,
+                         "totalCovered":  12,
+                         "coveredPercent":  100
+                     },
+                     {
+                         "name":  "CNUpdates",
+                         "totalLines":  34,
+                         "totalCovered":  34,
+                         "coveredPercent":  100
+                     },
+                     {
+                         "name":  "CNFeatures",
+                         "totalLines":  3,
+                         "totalCovered":  3,
+                         "coveredPercent":  100
+                     },
+                     {
+                         "name":  "CNRequests",
+                         "totalLines":  1,
+                         "totalCovered":  1,
+                         "coveredPercent":  100
+                     },
+                     {
+                         "name":  "CNReach",
+                         "totalLines":  23,
+                         "totalCovered":  23,
+                         "coveredPercent":  100
+                     },
+                     {
+                         "name":  "CNPortfolio",
+                         "totalLines":  2,
+                         "totalCovered":  2,
+                         "coveredPercent":  100
+                     }
+                 ],
+    "orgWideCoverage":  "86%"
+}

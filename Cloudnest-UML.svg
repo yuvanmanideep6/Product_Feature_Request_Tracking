@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820"><rect width="1200" height="820" fill="#f2f6fa"/>
+<text x="46" y="44" font-family="Segoe UI,Arial,sans-serif" font-weight="700" fill="#007b72" font-size="16">CLOUDNEST SOFTWARE   /   E.7    APEX CLASS DIAGRAM</text>
+<text x="46" y="93" font-family="Segoe UI,Arial,sans-serif" font-weight="700" fill="#122f49" font-size="35">How Cloudnest processes requests</text>
+<rect x="44" y="144" width="300" height="120" rx="9" fill="white" stroke="#c5d6df"/><rect x="44" y="144" width="300" height="44" rx="7" fill="#153955"/>
+<text x="59" y="173" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">CNBoard  /  with sharing</text>
+<text x="59" y="216" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ backlog()</text>
+<text x="59" y="244" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ review(featureId)</text>
+<rect x="449" y="144" width="300" height="148" rx="9" fill="white" stroke="#c5d6df"/><rect x="449" y="144" width="300" height="44" rx="7" fill="#00776e"/>
+<text x="464" y="173" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">CNTracker</text>
+<text x="464" y="216" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ prepare(features)</text>
+<text x="464" y="244" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ checkRequests(requests)</text>
+<text x="464" y="272" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ notifyChanges(items, previous)</text>
+<rect x="857" y="144" width="300" height="148" rx="9" fill="white" stroke="#c5d6df"/><rect x="857" y="144" width="300" height="44" rx="7" fill="#153955"/>
+<text x="872" y="173" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">CNUpdates  /  Queueable</text>
+<text x="872" y="216" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">- stages, lastId</text>
+<text x="872" y="244" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ execute(context)</text>
+<text x="872" y="272" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Uses CustomerMessage</text>
+<path d="M344 203 L449 203" stroke="#008576" fill="none" stroke-width="2.5"/>
+<text x="351" y="191" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="15">triggers</text>
+<path d="M749 203 L857 203" stroke="#008576" fill="none" stroke-width="2.5"/>
+<text x="758" y="191" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="15">enqueues</text>
+<rect x="44" y="361" width="300" height="120" rx="9" fill="white" stroke="#c5d6df"/><rect x="44" y="361" width="300" height="44" rx="7" fill="#153955"/>
+<text x="59" y="390" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">CNPortfolio  /  REST</text>
+<text x="59" y="433" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ demand()</text>
+<text x="59" y="461" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Read-only, user-mode SOQL</text>
+<rect x="449" y="361" width="300" height="148" rx="9" fill="white" stroke="#c5d6df"/><rect x="449" y="361" width="300" height="44" rx="7" fill="#153955"/>
+<text x="464" y="390" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">CNReach</text>
+<text x="464" y="433" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">[Batchable, Schedulable]</text>
+<text x="464" y="461" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ start(), execute(), finish()</text>
+<text x="464" y="489" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">Publishes CN_Reach__e</text>
+<rect x="857" y="361" width="300" height="92" rx="9" fill="white" stroke="#c5d6df"/><rect x="857" y="361" width="300" height="44" rx="7" fill="#153955"/>
+<text x="872" y="390" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">[interface] CustomerMessage</text>
+<text x="872" y="433" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ body(feature)</text>
+<path d="M1007 292 L1007 361" stroke="#008576" fill="none" stroke-width="2.5"/>
+<rect x="857" y="546" width="300" height="120" rx="9" fill="white" stroke="#c5d6df"/><rect x="857" y="546" width="300" height="44" rx="7" fill="#153955"/>
+<text x="872" y="575" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">[abstract] StatusMessage</text>
+<text x="872" y="618" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16">+ body(feature)</text>
+<text x="872" y="646" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16"># headline(stage)</text>
+<path d="M1007 481 L1007 546" stroke="#008576" fill="none" stroke-width="2.5"/>
+<text x="1018" y="521" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="15">implements</text>
+<rect x="44" y="549" width="300" height="92" rx="9" fill="white" stroke="#c5d6df"/><rect x="44" y="549" width="300" height="44" rx="7" fill="#153955"/>
+<text x="59" y="578" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">ProgressMessage</text>
+<text x="59" y="621" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16"># headline(stage)</text>
+<rect x="449" y="549" width="300" height="92" rx="9" fill="white" stroke="#c5d6df"/><rect x="449" y="549" width="300" height="44" rx="7" fill="#153955"/>
+<text x="464" y="578" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="white" font-size="18">DecisionMessage</text>
+<text x="464" y="621" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="16"># headline(stage)</text>
+<path d="M194 641 L194 700" stroke="#008576" fill="none" stroke-width="2.5"/>
+<path d="M599 641 L599 700" stroke="#008576" fill="none" stroke-width="2.5"/>
+<path d="M194 700 L1007 700" stroke="#008576" fill="none" stroke-width="2.5"/>
+<path d="M1007 700 L1007 666" stroke="#008576" fill="none" stroke-width="2.5"/>
+<text x="680" y="693" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="15">both extend StatusMessage</text>
+<text x="45" y="755" font-family="Segoe UI,Arial,sans-serif" font-weight="400" fill="#193953" font-size="17">CNFeatures and CNRequests invoke CNTracker on record changes. CNTestData creates isolated records for CNTrackerTest.</text>
+</svg>

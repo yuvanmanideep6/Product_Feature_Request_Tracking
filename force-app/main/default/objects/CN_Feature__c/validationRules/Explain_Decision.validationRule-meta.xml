@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Explain_Decision</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT($Permission.CN_Bypass),AND(OR(ISPICKVAL(Stage__c,&quot;Released&quot;),ISPICKVAL(Stage__c,&quot;Declined&quot;)),ISBLANK(Public_Update__c)))</errorConditionFormula>
+    <errorMessage>Add a public update before closing this feature.</errorMessage>
+</ValidationRule>

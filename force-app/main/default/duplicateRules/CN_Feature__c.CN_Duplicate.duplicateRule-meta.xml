@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DuplicateRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOnInsert>Block</actionOnInsert>
+    <actionOnUpdate>Block</actionOnUpdate>
+    <alertText>Open the existing feature in this product area and register the customer there.</alertText>
+    <duplicateRuleMatchRules>
+        <matchingRule>CN_Same_Feature</matchingRule>
+        <matchRuleSObjectType>CN_Feature__c</matchRuleSObjectType>
+    </duplicateRuleMatchRules>
+    <isActive>true</isActive>
+    <masterLabel>Cloudnest feature duplicates</masterLabel>
+    <securityOption>EnforceSharingRules</securityOption>
+    <sortOrder>1</sortOrder>
+</DuplicateRule>

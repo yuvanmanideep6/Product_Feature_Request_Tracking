@@ -1,0 +1,10 @@
+.tools/
+.sf/
+.sfdx/
+Cloudnest-Software.zip
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+*.log

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>CN_Triage</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Product lead triage</label>
+        <sharedTo>
+            <group>CN_Leads</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Stage__c</field>
+            <operation>equals</operation>
+            <value>New,Review,Planned,Building</value>
+        </criteriaItems>
+    </sharingCriteriaRules>
+</SharingRules>

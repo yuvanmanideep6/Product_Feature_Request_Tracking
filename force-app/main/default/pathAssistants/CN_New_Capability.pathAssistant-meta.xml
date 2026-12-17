@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>CN_Feature__c</entityName>
+    <fieldName>Stage__c</fieldName>
+    <masterLabel>Cloudnest New Capability</masterLabel>
+    <pathAssistantSteps>
+        <info>Check for similar requests and register each contact once.</info>
+        <picklistValueName>New</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>Estimate effort and submit for approval when demand is confirmed.</info>
+        <picklistValueName>Review</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>Record the delivery plan in internal notes.</info>
+        <picklistValueName>Planned</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>Update customers with a realistic progress note.</info>
+        <picklistValueName>Building</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>Explain where customers can find the change.</info>
+        <picklistValueName>Released</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>Explain the decision and offer a workaround.</info>
+        <picklistValueName>Declined</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>New_Capability</recordTypeName>
+</PathAssistant>

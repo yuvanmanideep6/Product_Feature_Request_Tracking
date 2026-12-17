@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Cloudnest Product Team</label>
+    <permissionSets>CN_Product</permissionSets>
+    <permissionSets>CN_Support</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>

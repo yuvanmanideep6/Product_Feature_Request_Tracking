@@ -1,0 +1,10 @@
+article { background:white; overflow:auto; border-radius:12px; position:relative; min-height:180px }
+header { display:flex; align-items:center; justify-content:space-between; background:#112f49; color:white; padding:24px }
+small { color:#78e3cb; letter-spacing:2px }
+h1 { font-size:26px; font-weight:600 }
+th,td,article>p { padding:14px 20px; border-bottom:1px solid #dde7ee }
+th { background:#eff5f9 }
+strong { background:#d7f6ee; color:#09554a; padding:5px 10px; border-radius:6px }
+a { font-weight:600; font-size:15px }
+td div { color:#51647b }
+[role=alert] { color:#aa1822 }
